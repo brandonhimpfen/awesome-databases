@@ -103,6 +103,7 @@ Tools for database administration and development.
 - [pgAdmin](https://www.pgadmin.org/) — PostgreSQL administration platform.
 - [DataGrip](https://www.jetbrains.com/datagrip/) — Database IDE from JetBrains.
 - [HeidiSQL](https://www.heidisql.com/) — Database management tool.
+- [Mongrel](https://www.visorcraft.com/mongrel) — Cross-platform desktop workbench for 30+ databases, terminals, SFTP, Docker/Kubernetes, and APIs.
 - [Beekeeper Studio](https://www.beekeeperstudio.io/) — Open-source SQL editor.
 - [Adminer](https://www.adminer.org/) — Lightweight database administration tool.
 
